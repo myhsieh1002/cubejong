@@ -3,23 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>浮方雀 CubeJong — 支援</title>
+<title>浮方雀 CubeJong — 支援 / Support</title>
 <style>
-  :root { --jade:#1a7349; --jade-dark:#0e4530; --ink:#23262e; --cream:#f6efda; }
-  * { box-sizing: border-box; }
-  body { margin:0; font-family:-apple-system,"PingFang TC","Helvetica Neue",Arial,sans-serif;
+  :root { --jade:#1a7349; --jade-dark:#0e4530; --ink:#23262e; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,"PingFang TC","PingFang SC","Hiragino Sans","Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;
          color:var(--ink); line-height:1.75; background:#fafaf7; }
-  header { background:linear-gradient(135deg,var(--jade),var(--jade-dark)); color:#fff;
-           padding:64px 24px; text-align:center; }
+  header { background:linear-gradient(135deg,var(--jade),var(--jade-dark)); color:#fff; padding:56px 24px; text-align:center; }
   header h1 { margin:0; font-size:2.6rem; letter-spacing:2px; }
-  header p { margin:10px 0 0; opacity:.9; font-size:1.1rem; }
-  main { max-width:720px; margin:0 auto; padding:40px 24px 80px; }
-  h2 { color:var(--jade); margin-top:40px; }
-  .card { background:#fff; border:1px solid #eee; border-radius:16px; padding:24px 28px; margin-top:20px;
-          box-shadow:0 2px 12px rgba(0,0,0,.04); }
+  header p { margin:8px 0 0; opacity:.9; }
+  nav { position:sticky; top:0; background:#fff; border-bottom:1px solid #eee; padding:10px; text-align:center; z-index:10; }
+  nav button { font:inherit; border:1px solid #ddd; background:#fff; color:var(--jade); border-radius:20px; padding:6px 14px; margin:3px; cursor:pointer; }
+  nav button.active { background:var(--jade); color:#fff; border-color:var(--jade); }
+  main { max-width:720px; margin:0 auto; padding:32px 24px 80px; }
+  section.lang { display:none; }
+  section.lang.active { display:block; }
+  h2 { color:var(--jade); margin-top:32px; }
+  .card { background:#fff; border:1px solid #eee; border-radius:16px; padding:20px 24px; margin-top:16px; box-shadow:0 2px 12px rgba(0,0,0,.04); }
   a { color:var(--jade); }
-  footer { text-align:center; color:#888; font-size:.9rem; padding:30px; }
   ul { padding-left:1.2em; }
+  footer { text-align:center; color:#888; font-size:.9rem; padding:30px; }
 </style>
 </head>
 <body>
@@ -27,38 +30,124 @@
   <h1>浮方雀 · CubeJong</h1>
   <p>懸浮立方麻將 · Apple Vision Pro</p>
 </header>
+<nav>
+  <button data-l="zh-Hant" class="active">繁體中文</button>
+  <button data-l="zh-Hans">简体中文</button>
+  <button data-l="en">English</button>
+  <button data-l="ja">日本語</button>
+  <button data-l="ko">한국어</button>
+</nav>
 <main>
-  <p>浮方雀是一款專為 Apple Vision Pro 打造的 3D 空間麻將連連看。麻將牌化為懸浮在你房間中的立方體，旋轉整叢牌、找出露在外側的相同圖案配對，把所有牌消光即可過關。</p>
 
-  <h2>玩法說明</h2>
-  <div class="card">
-    <ul>
+  <section class="lang active" data-l="zh-Hant">
+    <p>浮方雀是一款專為 Apple Vision Pro 打造的 3D 空間麻將連連看。麻將牌化為懸浮在你房間中的立方體，旋轉整叢牌、找出露在外側的相同圖案配對，把所有牌消光即可過關。</p>
+    <h2>玩法</h2>
+    <div class="card"><ul>
       <li>凝視一張「露在外側」的牌並捏合選取，再選另一張相同的牌即可消除。</li>
-      <li>正面找不到配對時，用手拖曳旋轉整叢牌，背面也許藏著可消的一對。</li>
-      <li>沉浸模式可雙手捏合縮放整叢牌的大小。</li>
-      <li>卡關時可使用提示、復原、洗牌。</li>
-      <li>支援桌面與沉浸兩種模式、四種牌堆形狀、三種難度與限時挑戰。</li>
-    </ul>
-  </div>
+      <li>正面找不到配對時，用手拖曳旋轉整叢牌；沉浸模式可雙手捏合縮放。</li>
+      <li>卡關時可使用提示、復原、洗牌。支援桌面與沉浸兩種模式、四種牌堆形狀、三種難度與限時挑戰。</li>
+    </ul></div>
+    <h2>常見問題</h2>
+    <div class="card">
+      <p><b>牌點不到？</b> 只有「露在外殼」的自由牌可選；被包住的牌要先消外層或旋轉換角度。</p>
+      <p><b>找不到配對？</b> 先旋轉看背面，或用「提示」；真的卡死用「洗牌」。</p>
+      <p><b>排行榜沒上傳？</b> 請確認已登入 Game Center。</p>
+    </div>
+    <h2>聯絡我們</h2>
+    <div class="card"><p>來信：<a href="mailto:myhsieh1002@gmail.com">myhsieh1002@gmail.com</a> ・ <a href="privacy.html">隱私權政策</a></p></div>
+  </section>
 
-  <h2>常見問題</h2>
-  <div class="card">
-    <p><b>Q：牌點不到 / 無法選取？</b><br>只有「露在外殼上」的自由牌可被選取。被包在裡面的牌需要先把外層消掉，或旋轉換個角度。</p>
-    <p><b>Q：找不到可消的配對？</b><br>先旋轉整叢牌查看背面；仍找不到時可使用「提示」，真的卡死可用「洗牌」重新發牌。</p>
-    <p><b>Q：排行榜成績沒有上傳？</b><br>請確認已登入 Game Center。</p>
-  </div>
+  <section class="lang" data-l="zh-Hans">
+    <p>浮方雀是一款专为 Apple Vision Pro 打造的 3D 空间麻将连连看。麻将牌化为悬浮在你房间中的立方体，旋转整丛牌、找出露在外侧的相同图案配对，把所有牌消光即可过关。</p>
+    <h2>玩法</h2>
+    <div class="card"><ul>
+      <li>凝视一张「露在外侧」的牌并捏合选取，再选另一张相同的牌即可消除。</li>
+      <li>正面找不到配对时，用手拖曳旋转整丛牌；沉浸模式可双手捏合缩放。</li>
+      <li>卡关时可使用提示、撤销、洗牌。支持桌面与沉浸两种模式、四种牌堆形状、三种难度与限时挑战。</li>
+    </ul></div>
+    <h2>常见问题</h2>
+    <div class="card">
+      <p><b>牌点不到？</b> 只有「露在外壳」的自由牌可选；被包住的牌要先消外层或旋转换角度。</p>
+      <p><b>找不到配对？</b> 先旋转看背面，或用「提示」；真的卡死用「洗牌」。</p>
+      <p><b>排行榜没上传？</b> 请确认已登录 Game Center。</p>
+    </div>
+    <h2>联系我们</h2>
+    <div class="card"><p>来信：<a href="mailto:myhsieh1002@gmail.com">myhsieh1002@gmail.com</a> ・ <a href="privacy.html">隐私政策</a></p></div>
+  </section>
 
-  <h2>聯絡我們</h2>
-  <div class="card">
-    <p>有任何問題、建議或回報問題，歡迎來信：<br>
-    <a href="mailto:myhsieh1002@gmail.com">myhsieh1002@gmail.com</a></p>
-  </div>
+  <section class="lang" data-l="en">
+    <p>CubeJong is a 3D spatial mahjong solitaire built for Apple Vision Pro. Mahjong tiles become cubes floating in your room — rotate the cluster, find matching pairs exposed on the outside, and clear every tile to win.</p>
+    <h2>How to Play</h2>
+    <div class="card"><ul>
+      <li>Gaze at a free tile on the outer shell and pinch to select, then pick another identical tile to clear them.</li>
+      <li>Can't find a match up front? Drag to rotate the whole cluster. In Immersive mode, pinch with both hands to resize.</li>
+      <li>Stuck? Use Hint, Undo, or Shuffle. Supports Tabletop and Immersive modes, four cluster shapes, three difficulties, and a Timed mode.</li>
+    </ul></div>
+    <h2>FAQ</h2>
+    <div class="card">
+      <p><b>Can't tap a tile?</b> Only free tiles on the outer shell are selectable; clear or rotate to reach buried ones.</p>
+      <p><b>No matches?</b> Rotate to check the back, or use Hint; if truly stuck, use Shuffle.</p>
+      <p><b>Scores not uploading?</b> Make sure you're signed in to Game Center.</p>
+    </div>
+    <h2>Contact</h2>
+    <div class="card"><p>Email: <a href="mailto:myhsieh1002@gmail.com">myhsieh1002@gmail.com</a> ・ <a href="privacy.html">Privacy Policy</a></p></div>
+  </section>
 
-  <h2>隱私權</h2>
-  <div class="card">
-    <p>請參閱 <a href="privacy.html">隱私權政策</a>。</p>
-  </div>
+  <section class="lang" data-l="ja">
+    <p>浮方雀（CubeJong）は Apple Vision Pro 向けの 3D 空間麻雀パズルです。麻雀牌が部屋に浮かぶ立方体になり、牌全体を回して外側に出た同じ絵柄のペアを見つけ、すべて消せばクリアです。</p>
+    <h2>遊び方</h2>
+    <div class="card"><ul>
+      <li>外側に出ている空き牌を見つめてピンチで選び、同じ牌をもう1枚選ぶと消えます。</li>
+      <li>正面で見つからない時は、手でドラッグして全体を回転。没入モードでは両手のピンチで拡大縮小できます。</li>
+      <li>詰まったらヒント・元に戻す・シャッフルを。デスクトップ／没入の2モード、4つの形、3つの難易度、タイムモードに対応。</li>
+    </ul></div>
+    <h2>よくある質問</h2>
+    <div class="card">
+      <p><b>牌が選べない？</b> 外側に出た空き牌だけ選べます。埋もれた牌は外側から消すか回して。</p>
+      <p><b>ペアが無い？</b> 回して裏側を確認、またはヒントを。完全に詰まったらシャッフル。</p>
+      <p><b>スコアが反映されない？</b> Game Center にサインインしているか確認してください。</p>
+    </div>
+    <h2>お問い合わせ</h2>
+    <div class="card"><p>メール：<a href="mailto:myhsieh1002@gmail.com">myhsieh1002@gmail.com</a> ・ <a href="privacy.html">プライバシーポリシー</a></p></div>
+  </section>
+
+  <section class="lang" data-l="ko">
+    <p>큐브종(CubeJong)은 Apple Vision Pro를 위한 3D 공간 마작 퍼즐입니다. 마작 타일이 방 안에 떠 있는 큐브가 되며, 더미를 돌려 바깥에 드러난 같은 무늬의 짝을 찾아 모두 없애면 클리어됩니다.</p>
+    <h2>플레이 방법</h2>
+    <div class="card"><ul>
+      <li>바깥에 드러난 자유 타일을 응시하고 손가락을 모아 선택한 뒤, 같은 타일을 하나 더 고르면 사라집니다.</li>
+      <li>정면에서 못 찾으면 손으로 드래그해 전체를 돌리세요. 몰입 모드에서는 양손 핀치로 크기를 조절합니다.</li>
+      <li>막히면 힌트·되돌리기·섞기를 사용하세요. 테이블/몰입 두 모드, 네 가지 모양, 세 난이도, 시간 제한 모드를 지원합니다.</li>
+    </ul></div>
+    <h2>자주 묻는 질문</h2>
+    <div class="card">
+      <p><b>타일을 선택할 수 없나요?</b> 바깥에 드러난 자유 타일만 선택할 수 있습니다. 안쪽 타일은 바깥부터 없애거나 돌리세요.</p>
+      <p><b>짝이 없나요?</b> 돌려서 뒷면을 확인하거나 힌트를 사용하세요. 완전히 막히면 섞기를.</p>
+      <p><b>점수가 올라가지 않나요?</b> Game Center에 로그인했는지 확인하세요.</p>
+    </div>
+    <h2>문의</h2>
+    <div class="card"><p>이메일: <a href="mailto:myhsieh1002@gmail.com">myhsieh1002@gmail.com</a> ・ <a href="privacy.html">개인정보 처리방침</a></p></div>
+  </section>
+
 </main>
 <footer>© 2026 Ming-Yu Hsieh · 浮方雀 CubeJong</footer>
+<script>
+  const btns = document.querySelectorAll('nav button');
+  const secs = document.querySelectorAll('section.lang');
+  function show(l){
+    btns.forEach(b=>b.classList.toggle('active', b.dataset.l===l));
+    secs.forEach(s=>s.classList.toggle('active', s.dataset.l===l));
+    document.documentElement.lang = l;
+  }
+  btns.forEach(b=>b.addEventListener('click',()=>show(b.dataset.l)));
+  const nav = (navigator.language||'zh-Hant').toLowerCase();
+  let init='zh-Hant';
+  if(nav.startsWith('zh-hans')||nav==='zh-cn'||nav==='zh-sg') init='zh-Hans';
+  else if(nav.startsWith('zh')) init='zh-Hant';
+  else if(nav.startsWith('en')) init='en';
+  else if(nav.startsWith('ja')) init='ja';
+  else if(nav.startsWith('ko')) init='ko';
+  show(init);
+</script>
 </body>
 </html>
